@@ -1,0 +1,7 @@
+streamlit
+scikit-learn
+ltk
+joblib
+pandas
+numpy
+streamlit-serverless
