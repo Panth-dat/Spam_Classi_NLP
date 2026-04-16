@@ -1,7 +1,5 @@
-streamlit
-scikit-learn
-ltk
 joblib
+nltk
 pandas
-numpy
-streamlit-serverless
+scikit-learn
+streamlit
